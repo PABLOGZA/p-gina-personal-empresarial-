@@ -1,0 +1,99 @@
+/* 1. COLORES Y FONDO */
+body {
+    background-color: #0b0e14; /* Fondo oscuro */
+    color: white;              /* Letras blancas */
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* 2. BARRA DE NAVEGACIÓN (Alineada con Flexbox) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background-color: #161b22;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.logo img { height: 40px; } /* Tamaño del logo */
+.logo span { color: #00f2ff; } /* Color cyan al 2026 */
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* 3. EL TRUCO PARA ACOMODAR DE 3 EN 3 (Grid) */
+.contenedor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Crea columnas de 3 */
+    gap: 20px;
+    padding: 20px 10%;
+}
+
+.titulo { text-align: center; margin-top: 50px; }
+
+/* 4. TARJETAS (CARDS) */
+.tarjeta {
+    background-color: #1c2128;
+    border: 1px solid #30363d;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.tarjeta img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+.lista { padding-left: 20px; }
+.lista-usa {
+    column-count: 2; 
+}
+
+/* 6. FORMULARIO SIMPLE */
+.formulario-caja {
+    max-width: 400px;
+    margin: 50px auto;
+    background-color: #1c2128;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 20px 0;
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    color: white;
+    border-radius: 5px;
+}
+
+.boton {
+    width: 100%;
+    padding: 10px;
+    background-color: #7000ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* 7. PIE DE PÁGINA */
+footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+    opacity: 0.6;
+}
